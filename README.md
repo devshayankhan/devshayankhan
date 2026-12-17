@@ -1,5 +1,5 @@
 <h1 align="center">Shayan Khan</h1>
-<p align="center"><b>Full-stack engineer &amp; co-founder of Faylcon Technologies</b></p>
+<p align="center"><b>Full-stack engineer &amp; consultant: custom software, servers, automation &amp; AI</b></p>
 <p align="center"><i>Built to outpace — a peregrine hits 390&nbsp;km/h in a dive. I build like that feels normal.</i></p>
 
 ---
@@ -31,12 +31,8 @@ I design, build and ship production software end to end — web platforms, mobil
 **Cloud** AWS · Docker · Linux · CI/CD
 **Payments** Stripe · PayPal · Paystack · local gateways
 
-### 🦅 Faylcon Technologies
-
-Co-founder & engineer at **Faylcon Technologies** — a founder-led software studio. Small senior teams, weekly demos, and honest timelines. We ship.
-
 ### 📫 Get in touch
 
-Open to freelance and studio work. Reach out through GitHub.
+Open to freelance work. Reach out through GitHub or LinkedIn.
 
 <sub>Built to outpace.</sub>
